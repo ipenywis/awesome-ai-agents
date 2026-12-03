@@ -171,6 +171,17 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 <p><strong>Interfaces:</strong> Agent plugins</p>
 </div>
 
+### Doxa
+<div><a href="https://github.com/Doxahq/doxa"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Doxahq/doxa"><img src="https://img.shields.io/github/stars/Doxahq/doxa?style=social" alt="GitHub stars"></a></div>
+<p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Doxahq">@Doxahq</a></p>
+<p>🤖 AI Agents | 🔌 MCP Servers</p>
+
+<p>Doxa is an open-source AI docs platform with an agent that writes documentation from a GitHub repository and updates the affected pages when a pull request merges. Other agents can edit the docs on branches through its MCP server, and publishing needs a person's approval by default.</p>
+
+<p><a href="https://github.com/Doxahq/doxa">github</a></p>
+<p><strong>Interfaces:</strong> Web dashboard · GitHub App · MCP server</p>
+</div>
+
 ### DSH Studio
 <div><a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/badge/Repository-Public-green" alt="Repository verification"></a> <a href="https://github.com/Moresyl/dsh-studio"><img src="https://img.shields.io/github/stars/Moresyl/dsh-studio?style=social" alt="GitHub stars"></a></div>
 <p class="project-provenance"><strong>Submitted by:</strong> <em>not yet recovered from repository history</em> · <strong>Maintained by:</strong> <em>not yet verified</em> · <strong>Repository owner:</strong> <a href="https://github.com/Moresyl">@Moresyl</a></p>

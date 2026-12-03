@@ -111,6 +111,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 - [DevIntern](../projects/d.md#devintern) — A self-hosted worker that turns issue-tracker assignments into coding-agent work and handles follow-up from PR feedback.
 - [Dex](../projects/d.md#dex) — A set of coding-agent skills for exploring, maintaining, and transforming analytics projects.
 - [Dorothy](../projects/d.md#dorothy) — A desktop workspace for orchestrating, monitoring, and automating multiple AI coding agents.
+- [Doxa](../projects/d.md#doxa) — Doxa is an open-source AI docs platform with an agent that writes documentation from a GitHub repository and updates the affected pages when a pull request merges. Other agents can edit the docs on branches through its MCP server, and publishing needs a person's approval by default.
 - [Due Diligence Agents](../projects/d.md#due-diligence-agents) — A local forensic M&A due-diligence application that coordinates specialist agents across nine domains and traces findings to source pages and quotations.
 - [Elflodge](../projects/e.md#elflodge) — A local runner for submitting jobs to sandboxed agents in parallel, with a job API and a dashboard for tracking results.
 - [EliaAgent](../projects/e.md#eliaagent) — An OpenCode-based runtime for scheduled, persistent subagents, each with an isolated workspace, plus fleet status, streaming logs, retries, and restart handling.

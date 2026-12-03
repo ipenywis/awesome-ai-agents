@@ -21,7 +21,7 @@ Listings require a public project repository on GitHub, GitLab.com, or Codeberg.
 
 Browse projects by category. Project details include contribution credit and source links.
 
-- [🤖 AI Agents](categories/ai-agents.md) (249)
+- [🤖 AI Agents](categories/ai-agents.md) (250)
 - [🧠 Long-Term Memory](categories/long-term-memory.md) (39)
 - [⚙️ Development Frameworks](categories/development-frameworks.md) (123)
 - [🚫💻 No-Code Development Frameworks](categories/no-code-development-frameworks.md) (5)
@@ -46,7 +46,7 @@ Browse projects by category. Project details include contribution credit and sou
 - [💻 Terminal-Friendly](categories/terminal-friendly.md) (53)
 - [🤖 Assistants API](categories/assistants-api.md) (1)
 - [👤 Personal Assistants](categories/personal-assistants.md) (34)
-- [🔌 MCP Servers](categories/mcp-servers.md) (74)
+- [🔌 MCP Servers](categories/mcp-servers.md) (75)
 - [ Function Calling](categories/function-calling.md) (4)
 
 ## 🙋‍♂️ Hire Me

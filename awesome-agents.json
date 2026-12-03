@@ -1,6 +1,32 @@
 {
   "agents": [
     {
+      "id": "doxa-a3610d73",
+      "project": "Doxa",
+      "project_description": "Doxa is an open-source AI docs platform with an agent that writes documentation from a GitHub repository and updates the affected pages when a pull request merges. Other agents can edit the docs on branches through its MCP server, and publishing needs a person's approval by default.",
+      "has_public_repository": true,
+      "categories": [
+        "AI Agents",
+        "MCP Servers"
+      ],
+      "interfaces": [
+        "Web dashboard",
+        "GitHub App",
+        "MCP server"
+      ],
+      "sources": [
+        {
+          "source": "github",
+          "source_url": "https://github.com/Doxahq/doxa",
+          "repository_owner": "Doxahq",
+          "repository_owner_url": "https://github.com/Doxahq",
+          "stars_last_updated": null,
+          "repository_checked_at": "2026-12-03T14:07:52Z",
+          "repository_status": "active"
+        }
+      ]
+    },
+    {
       "id": "bello-5f3bb42a",
       "project": "Bello",
       "project_description": "Bello is an open-source Python CLI that runs a coding task through a coder agent and optional runtime supervisor, completion reviewer and adversary roles. Each role has its own model and reasoning effort, from a Codex or Claude Code subscription or from OpenAI, Anthropic or OpenRouter APIs.",
